@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عبدالحميد محمد نصف الضيعة | ملف مهني</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Arabic-friendly fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-dot"></span>
+        عبدالحميد الضيعة
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">عني</a></li>
+        <li><a href="#education" class="nav-link">التعليم</a></li>
+        <li><a href="#experience" class="nav-link">الخبرة</a></li>
+        <li><a href="#skills" class="nav-link">المهارات</a></li>
+        <li><a href="#certifications" class="nav-link">الدورات</a></li>
+        <li><a href="#contact" class="nav-link">التواصل</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="قائمة التنقل">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <!--
+      ========================================================
+      VIDEO BACKGROUND:
+      Replace the src attributes below with your actual video file.
+      Place your video file (e.g., hero-bg.mp4) in the same folder as index.html.
+      Supported formats: MP4 (recommended), WebM.
+      ========================================================
+    -->
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="./WhatsApp Video 2026-04-28 at 14.39.24.mp4" type="video/mp4" />
+      <source src="hero-bg.webm" type="video/webm" />
+      <!-- If no video is available, the gradient fallback in CSS will show instead -->
+    </video>
+
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge animate-in" style="--delay: 0.2s">
+        <span class="badge-dot"></span>
+        متاح للعمل
+      </div>
+      <h1 class="hero-title animate-in" style="--delay: 0.5s">
+        عبدالحميد<br />
+        <span class="title-accent">محمد الضيعة</span>
+      </h1>
+      <p class="hero-subtitle animate-in" style="--delay: 0.8s">
+        معلم صف مؤهل · خبير بيانات إنساني · مراقب جودة مياه
+      </p>
+      <p class="hero-tagline animate-in" style="--delay: 1s">
+        أكثر من ٦ سنوات من الخبرة في العمل الإنساني وخدمة المجتمع في إدلب
+      </p>
+      <div class="hero-buttons animate-in" style="--delay: 1.2s">
+        <a href="#about" class="btn btn-primary">
+          <span>عرض الملف الشخصي</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="./سيفي عبد11-1.pdf" class="btn btn-secondary" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>تحميل السيرة الذاتية</span>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>تواصل معي</span>
+        </a>
+      </div>
+      <div class="hero-stats animate-in" style="--delay: 1.5s">
+        <div class="stat-item">
+          <span class="stat-number" data-count="6">0</span>
+          <span class="stat-label">سنوات خبرة</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="7">0</span>
+          <span class="stat-label">وظائف سابقة</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="7">0</span>
+          <span class="stat-label">شهادات ودورات</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>اسحب للأسفل</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">من أنا</span>
+        <h2 class="section-title">نبذة شخصية</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-card-frame">
+            <div class="profile-avatar">
+              <div class="avatar-initials">ع.م</div>
+              <div class="avatar-ring ring-1"></div>
+              <div class="avatar-ring ring-2"></div>
+            </div>
+            <div class="about-info-chips">
+              <div class="chip">
+                <span class="chip-icon">📍</span>
+                مدينة إدلب، سوريا
+              </div>
+              <div class="chip">
+                <span class="chip-icon">🎂</span>
+                1 يناير 1994
+              </div>
+              <div class="chip">
+                <span class="chip-icon">📧</span>
+                Alhameedabd09@gmail.com
+              </div>
+              <div class="chip">
+                <span class="chip-icon">📱</span>
+                00212609808223
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <h3 class="about-heading">أهدافي المهنية</h3>
+          <p class="about-paragraph">
+            أنا معلم صف مؤهل من جامعة إدلب، أمتلك شغفاً حقيقياً بالعمل الإنساني وخدمة المجتمع.
+            أسعى دائماً إلى تطوير ذاتي مهنياً وبناء شبكة علاقات راسخة تُمكّنني من تقديم أثر إيجابي ملموس.
+          </p>
+          <p class="about-paragraph">
+            خلال مسيرتي المهنية، عملت مع عدد من المنظمات الإنسانية في مجالات جمع البيانات، ومراقبة جودة المياه،
+            والتحقق الميداني، والإشراف على التوزيع — مما منحني رؤية ميدانية عميقة وخبرة عملية متكاملة.
+          </p>
+          <div class="about-values">
+            <div class="value-item">
+              <div class="value-icon">🎯</div>
+              <div>
+                <h4>الدقة والجودة</h4>
+                <p>الالتزام بأعلى معايير الجودة في كل مهمة</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🤝</div>
+              <div>
+                <h4>روح الفريق</h4>
+                <p>القدرة على التعاون والعمل ضمن بيئات متنوعة</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🔒</div>
+              <div>
+                <h4>السرية والمهنية</h4>
+                <p>الالتزام بمدونة السلوك ومبادئ العمل الإنساني</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">المسار الأكاديمي</span>
+        <h2 class="section-title">التعليم</h2>
+      </div>
+      <div class="education-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-body">
+          <div class="edu-meta">
+            <span class="edu-badge">بكالوريوس</span>
+          </div>
+          <h3 class="edu-title">تربية معلم صف</h3>
+          <p class="edu-institution">جامعة إدلب — إدلب، سوريا</p>
+          <p class="edu-desc">
+            تخصص في إعداد المعلمين وعلوم التربية، مع التركيز على أساليب التدريس الحديثة
+            وإدارة الفصل الدراسي وتطوير المناهج التعليمية.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">المسيرة المهنية</span>
+        <h2 class="section-title">خبرة العمل</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-org-badge">منظمة أمل للإغاثة والتنمية</div>
+              <span class="tl-duration">٣ أشهر</span>
+            </div>
+            <h3 class="tl-role">مشرف توزيع</h3>
+            <p class="tl-desc">الإشراف على عمليات توزيع المساعدات الإنسانية وضمان وصولها للمستفيدين بكفاءة وشفافية.</p>
+            <div class="tl-tags">
+              <span class="tag">إشراف</span>
+              <span class="tag">إغاثة</span>
+              <span class="tag">لوجستيات</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-org-badge">المركز الصحي — أورم الجوز</div>
+              <span class="tl-duration">٨ أشهر</span>
+            </div>
+            <h3 class="tl-role">موظف استقبال</h3>
+            <p class="tl-desc">إدارة عمليات الاستقبال وتنسيق المواعيد وتوجيه المرضى وضمان حسن سير الخدمات الصحية.</p>
+            <div class="tl-tags">
+              <span class="tag">خدمة المجتمع</span>
+              <span class="tag">صحة</span>
+              <span class="tag">إدارة</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-org-badge">محطة مياه أريحا</div>
+              <span class="tl-duration">١٢ شهراً</span>
+            </div>
+            <h3 class="tl-role">مراقب جودة مياه</h3>
+            <p class="tl-desc">مراقبة معايير جودة المياه وإعداد التقارير الفنية الدورية للتأكد من سلامة المياه وصلاحيتها للاستخدام.</p>
+            <div class="tl-tags">
+              <span class="tag">جودة المياه</span>
+              <span class="tag">مراقبة فنية</span>
+              <span class="tag">تقارير</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-org-badge">IYD</div>
+              <span class="tl-duration">٦ أشهر</span>
+            </div>
+            <h3 class="tl-role">مراقب جودة مياه</h3>
+            <p class="tl-desc">تقييم شامل لجودة المياه وإجراء الاختبارات الميدانية ورفع التقارير لضمان معايير المياه الآمنة.</p>
+            <div class="tl-tags">
+              <span class="tag">IYD</span>
+              <span class="tag">رقابة ميدانية</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-org-badge">منظمة نسائم خير</div>
+              <span class="tl-duration">٨ أشهر + ٢ أشهر</span>
+            </div>
+            <h3 class="tl-role">جامع بيانات / عامل تحقق واستبيانات</h3>
+            <p class="tl-desc">جمع البيانات الميدانية وإجراء الاستبيانات والتحقق من صحة المعلومات باستخدام أدوات رقمية متخصصة.</p>
+            <div class="tl-tags">
+              <span class="tag">بيانات</span>
+              <span class="tag">Kobo Tools</span>
+              <span class="tag">استبيانات</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-org-badge">فريق الوعي التطوعي</div>
+              <span class="tl-duration">٦ أشهر</span>
+            </div>
+            <h3 class="tl-role">جامع بيانات</h3>
+            <p class="tl-desc">جمع وتنظيم البيانات المجتمعية دعماً لحملات التوعية والمبادرات التطوعية في المنطقة.</p>
+            <div class="tl-tags">
+              <span class="tag">تطوع</span>
+              <span class="tag">توعية</span>
+              <span class="tag">مجتمع</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">الكفاءات</span>
+        <h2 class="section-title">المهارات</h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Computer Skills -->
+        <div class="skills-block reveal">
+          <h3 class="skills-block-title">
+            <span class="block-icon">💻</span>
+            مهارات الحاسوب
+          </h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Microsoft Office</span>
+                <span class="skill-pct">ممتاز</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Gmail</span>
+                <span class="skill-pct">ممتاز</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Google Drive</span>
+                <span class="skill-pct">ممتاز</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Kobo Tools</span>
+                <span class="skill-pct">ممتاز</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Personal Skills -->
+        <div class="skills-block reveal">
+          <h3 class="skills-block-title">
+            <span class="block-icon">🌟</span>
+            المهارات الشخصية
+          </h3>
+          <div class="personal-skills-grid">
+            <div class="ps-card">
+              <span class="ps-icon">📊</span>
+              <span>إعداد التقارير</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">⌨️</span>
+              <span>سرعة الكتابة</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">🗣️</span>
+              <span>مهارات تواصل</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">👥</span>
+              <span>العمل الجماعي</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">🗂️</span>
+              <span>التنظيم</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">🤲</span>
+              <span>مبادئ إنسانية</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">🔐</span>
+              <span>السرية والخصوصية</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">🧩</span>
+              <span>حل المشكلات</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">🚗</span>
+              <span>التنقل الميداني</span>
+            </div>
+            <div class="ps-card">
+              <span class="ps-icon">⚡</span>
+              <span>التكيّف مع التحديات</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Language Skills -->
+        <div class="skills-block reveal">
+          <h3 class="skills-block-title">
+            <span class="block-icon">🌐</span>
+            اللغات
+          </h3>
+          <div class="lang-cards">
+            <div class="lang-card">
+              <div class="lang-flag">🇸🇦</div>
+              <div class="lang-info">
+                <h4>العربية</h4>
+                <p>اللغة الأم</p>
+              </div>
+              <div class="lang-dots">
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+              </div>
+            </div>
+            <div class="lang-card">
+              <div class="lang-flag">🇬🇧</div>
+              <div class="lang-info">
+                <h4>الإنجليزية</h4>
+                <p>جيد جداً</p>
+              </div>
+              <div class="lang-dots">
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS SECTION ===== -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">التطوير المهني</span>
+        <h2 class="section-title">الدورات والشهادات</h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">🖥️</div>
+          <div class="cert-body">
+            <h3>ICDL</h3>
+            <p>الرخصة الدولية لقيادة الحاسوب</p>
+            <span class="cert-issuer">أكاديمية الفارس</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">📈</div>
+          <div class="cert-body">
+            <h3>المراقبة والتقييم</h3>
+            <p>مهارات الرقابة وتقييم البرامج الإنسانية</p>
+            <span class="cert-issuer">أكاديمية النهضة</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">🏛️</div>
+          <div class="cert-body">
+            <h3>التوعية المدنية</h3>
+            <p>التوعية بالحقوق والواجبات المدنية</p>
+            <span class="cert-issuer">منظمة ACU</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">🏥</div>
+          <div class="cert-body">
+            <h3>توعية صحية</h3>
+            <p>مبادئ الصحة العامة والتوعية المجتمعية</p>
+            <span class="cert-issuer">أكاديمية الفارس</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">💬</div>
+          <div class="cert-body">
+            <h3>مهارات التواصل الاجتماعي الفعال</h3>
+            <p>تقنيات التواصل والتفاوض والعلاقات العامة</p>
+            <span class="cert-issuer">منظمة الخضراء</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">🛡️</div>
+          <div class="cert-body">
+            <h3>دبلوم الحماية</h3>
+            <p>الحماية الإنسانية ومبادئ حقوق الإنسان</p>
+            <span class="cert-issuer">Expert Academy</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">👶</div>
+          <div class="cert-body">
+            <h3>حماية الطفل</h3>
+            <p>حقوق الطفل وآليات الحماية وصون الكرامة</p>
+            <span class="cert-issuer">أكاديمية النهضة</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REFERENCES SECTION ===== -->
+  <section class="section section-alt" id="references">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">التوصيات</span>
+        <h2 class="section-title">المراجع المهنية</h2>
+      </div>
+      <div class="refs-grid">
+        <div class="ref-card reveal">
+          <div class="ref-avatar">ع.ش</div>
+          <div class="ref-body">
+            <h3>عبد الحليم شوشان</h3>
+            <p class="ref-role">مدير فريق أبجد التطوعي</p>
+            <a href="mailto:Abjad.syr@gmail.com" class="ref-contact">Abjad.syr@gmail.com</a>
+            <a href="tel:0090537957814" class="ref-contact">0090537957814</a>
+          </div>
+        </div>
+        <div class="ref-card reveal">
+          <div class="ref-avatar">ن.ع</div>
+          <div class="ref-body">
+            <h3>نسمة سيد عيسى</h3>
+            <p class="ref-role">مديرة مركز أمل — كفر تخاريم</p>
+            <a href="mailto:Nasma.sayed.issa@gmail.ngo" class="ref-contact">Nasma.sayed.issa@gmail.ngo</a>
+            <a href="tel:00352681587610" class="ref-contact">00352681587610</a>
+          </div>
+        </div>
+        <div class="ref-card reveal">
+          <div class="ref-avatar">م.د</div>
+          <div class="ref-body">
+            <h3>محمود دلو</h3>
+            <p class="ref-role">مسؤول الموارد البشرية — نسائم خير</p>
+            <a href="mailto:m.dello@nasaemkhair.org" class="ref-contact">m.dello@nasaemkhair.org</a>
+            <a href="tel:00352681539554" class="ref-contact">00352681539554</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">ابق على تواصل</span>
+        <h2 class="section-title">تواصل معي</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-intro">
+            أنا متاح للفرص الوظيفية في مجال العمل الإنساني والتعليم. لا تتردد في التواصل معي.
+          </p>
+          <div class="contact-cards">
+            <a href="mailto:Alhameedabd09@gmail.com" class="contact-item">
+              <div class="ci-icon">✉️</div>
+              <div class="ci-text">
+                <span class="ci-label">البريد الإلكتروني</span>
+                <span class="ci-value">Alhameedabd09@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://wa.me/212609808223" target="_blank" class="contact-item">
+              <div class="ci-icon">💬</div>
+              <div class="ci-text">
+                <span class="ci-label">واتساب</span>
+                <span class="ci-value">00212609808223</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="ci-icon">📍</div>
+              <div class="ci-text">
+                <span class="ci-label">الموقع</span>
+                <span class="ci-value">مدينة إدلب، سوريا</span>
+              </div>
+            </div>
+          </div>
+        </div>
+     
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-name">عبدالحميد محمد الضيعة</p>
+        <p class="footer-tagline">معلم | إنساني | محترف بيانات</p>
+        <p class="footer-copy">© 2025 جميع الحقوق محفوظة</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
